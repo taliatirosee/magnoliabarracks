@@ -33,18 +33,35 @@ void xor_checksum() {
     (void)checksum;
 }
 
+void count_zeros() {
+    int n = 102030;
+    int zeros = 0;
+    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
+    (void)zeros;
+}
+
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
 extern "C" int placid_canyon();
-extern "C" void gentle_haven();
-extern "C" void placid_marble();
-extern "C" void mellow_compass();
+extern "C" void verdant_marble();
+extern "C" void sable_ripple();
 
 int main() {
     leading_zeros();
     least_multiple();
     sum_squares();
     xor_checksum();
-    gentle_haven();
-    placid_marble();
-    mellow_compass();
+    count_zeros();
+    greatest_divisor();
+    verdant_marble();
+    sable_ripple();
     return placid_canyon();
 }
