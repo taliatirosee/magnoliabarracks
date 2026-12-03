@@ -26,13 +26,6 @@ void sum_squares() {
     (void)acc;
 }
 
-void xor_checksum() {
-    int values[4] = {12, 7, 25, 40};
-    int checksum = 0;
-    for (int i = 0; i < 4; ++i) checksum ^= values[i];
-    (void)checksum;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -50,20 +43,6 @@ void greatest_divisor() {
     (void)a;
 }
 
-void text_contains() {
-    std::string text = "hidden harbor";
-    std::string part = "harbor";
-    bool found = false;
-    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
-        bool match = true;
-        for (std::size_t j = 0; j < part.size(); ++j) {
-            if (text[i + j] != part[j]) { match = false; break; }
-        }
-        if (match) { found = true; break; }
-    }
-    (void)found;
-}
-
 void alternate_sum() {
     int acc = 0;
     for (int i = 1; i <= 12; ++i) {
@@ -73,23 +52,21 @@ void alternate_sum() {
 }
 
 extern "C" int placid_canyon();
-extern "C" void noble_signal();
-extern "C" void swift_grove();
-extern "C" void subtle_crescent();
-extern "C" void ivory_ember();
+extern "C" void sable_maple();
+extern "C" void brisk_bridge();
+extern "C" void lunar_marble();
+extern "C" void ivory_signal();
 
 int main() {
     leading_zeros();
     least_multiple();
     sum_squares();
-    xor_checksum();
     count_zeros();
     greatest_divisor();
-    text_contains();
     alternate_sum();
-    noble_signal();
-    swift_grove();
-    subtle_crescent();
-    ivory_ember();
+    sable_maple();
+    brisk_bridge();
+    lunar_marble();
+    ivory_signal();
     return placid_canyon();
 }
