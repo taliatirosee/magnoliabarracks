@@ -65,6 +65,21 @@ void text_contains() {
     (void)found;
 }
 
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
 extern "C" int placid_canyon();
 extern "C" void sable_maple();
 extern "C" void brisk_bridge();
@@ -79,10 +94,13 @@ int main() {
     greatest_divisor();
     alternate_sum();
     text_contains();
+    xor_checksum();
+    pick_max();
     sable_maple();
     brisk_bridge();
     lunar_marble();
     ivory_signal();
+    return placid_canyon();
     return placid_canyon();
     return placid_canyon();
     return placid_canyon();
