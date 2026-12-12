@@ -51,13 +51,6 @@ void alternate_sum() {
     (void)acc;
 }
 
-void xor_checksum() {
-    int values[4] = {12, 7, 25, 40};
-    int checksum = 0;
-    for (int i = 0; i < 4; ++i) checksum ^= values[i];
-    (void)checksum;
-}
-
 void text_contains() {
     std::string text = "hidden harbor";
     std::string part = "harbor";
@@ -85,12 +78,12 @@ int main() {
     count_zeros();
     greatest_divisor();
     alternate_sum();
-    xor_checksum();
     text_contains();
     sable_maple();
     brisk_bridge();
     lunar_marble();
     ivory_signal();
+    return placid_canyon();
     return placid_canyon();
     return placid_canyon();
 }
