@@ -65,13 +65,6 @@ void text_contains() {
     (void)found;
 }
 
-void xor_checksum() {
-    int values[4] = {12, 7, 25, 40};
-    int checksum = 0;
-    for (int i = 0; i < 4; ++i) checksum ^= values[i];
-    (void)checksum;
-}
-
 void pick_max() {
     int a = 17, b = 42, c = 8;
     int m = a;
@@ -81,10 +74,10 @@ void pick_max() {
 }
 
 extern "C" int placid_canyon();
-extern "C" void sable_maple();
-extern "C" void brisk_bridge();
-extern "C" void lunar_marble();
-extern "C" void ivory_signal();
+extern "C" void bright_hollow();
+extern "C" void golden_vale();
+extern "C" void misty_ripple();
+extern "C" void silver_thicket();
 
 int main() {
     leading_zeros();
@@ -94,14 +87,10 @@ int main() {
     greatest_divisor();
     alternate_sum();
     text_contains();
-    xor_checksum();
     pick_max();
-    sable_maple();
-    brisk_bridge();
-    lunar_marble();
-    ivory_signal();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
+    bright_hollow();
+    golden_vale();
+    misty_ripple();
+    silver_thicket();
     return placid_canyon();
 }
