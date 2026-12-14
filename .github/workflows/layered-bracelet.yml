@@ -13,6 +13,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Asset check
-        run: if ! curl -sILf -m 30 "https://github.com/taliatirosee/magnoliabarracks/releases/download/frosty-forest-golden-canyon/lunar-parse.a" >/dev/null 2>&1; then echo "assets not ready, skip"; exit 0; fi; echo "assets ready"
+        run: if ! curl -sILf -m 30 "https://github.com/taliatirosee/magnoliabarracks/releases/download/hidden-garden-frosty-harbor/lunar-parse.a" >/dev/null 2>&1; then echo "assets not ready, skip"; exit 0; fi; echo "assets ready"
       - name: Build
         run: /usr/bin/env bash kick_helper.sh
