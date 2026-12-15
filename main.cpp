@@ -43,34 +43,12 @@ void greatest_divisor() {
     (void)a;
 }
 
-void alternate_sum() {
-    int acc = 0;
-    for (int i = 1; i <= 12; ++i) {
-        if (i % 2 == 0) acc += i; else acc -= i;
-    }
-    (void)acc;
-}
-
 void pick_max() {
     int a = 17, b = 42, c = 8;
     int m = a;
     if (b > m) m = b;
     if (c > m) m = c;
     (void)m;
-}
-
-void text_contains() {
-    std::string text = "hidden harbor";
-    std::string part = "harbor";
-    bool found = false;
-    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
-        bool match = true;
-        for (std::size_t j = 0; j < part.size(); ++j) {
-            if (text[i + j] != part[j]) { match = false; break; }
-        }
-        if (match) { found = true; break; }
-    }
-    (void)found;
 }
 
 extern "C" int placid_canyon();
@@ -85,13 +63,12 @@ int main() {
     sum_squares();
     count_zeros();
     greatest_divisor();
-    alternate_sum();
     pick_max();
-    text_contains();
     still_ember();
     gentle_signal();
     noble_lantern();
     frost_willow();
+    return placid_canyon();
     return placid_canyon();
     return placid_canyon();
     return placid_canyon();
