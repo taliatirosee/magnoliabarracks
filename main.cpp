@@ -51,6 +51,27 @@ void xor_checksum() {
     (void)checksum;
 }
 
+void count_zeros() {
+    int n = 102030;
+    int zeros = 0;
+    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
+    (void)zeros;
+}
+
+void text_contains() {
+    std::string text = "hidden harbor";
+    std::string part = "harbor";
+    bool found = false;
+    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
+        bool match = true;
+        for (std::size_t j = 0; j < part.size(); ++j) {
+            if (text[i + j] != part[j]) { match = false; break; }
+        }
+        if (match) { found = true; break; }
+    }
+    (void)found;
+}
+
 extern "C" int placid_canyon();
 extern "C" void still_ember();
 extern "C" void gentle_signal();
@@ -64,10 +85,13 @@ int main() {
     pick_max();
     least_multiple();
     xor_checksum();
+    count_zeros();
+    text_contains();
     still_ember();
     gentle_signal();
     noble_lantern();
     frost_willow();
+    return placid_canyon();
     return placid_canyon();
     return placid_canyon();
     return placid_canyon();
