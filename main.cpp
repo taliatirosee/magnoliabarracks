@@ -8,29 +8,10 @@ void leading_zeros() {
     (void)zeros;
 }
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 void sum_squares() {
     int acc = 0;
     for (int i = -5; i <= 5; ++i) acc += i * i;
     (void)acc;
-}
-
-void count_zeros() {
-    int n = 102030;
-    int zeros = 0;
-    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
-    (void)zeros;
 }
 
 void greatest_divisor() {
@@ -59,15 +40,14 @@ extern "C" void frost_willow();
 
 int main() {
     leading_zeros();
-    least_multiple();
     sum_squares();
-    count_zeros();
     greatest_divisor();
     pick_max();
     still_ember();
     gentle_signal();
     noble_lantern();
     frost_willow();
+    return placid_canyon();
     return placid_canyon();
     return placid_canyon();
     return placid_canyon();
