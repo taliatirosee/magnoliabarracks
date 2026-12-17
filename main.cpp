@@ -32,6 +32,25 @@ void pick_max() {
     (void)m;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
 extern "C" int placid_canyon();
 extern "C" void still_ember();
 extern "C" void gentle_signal();
@@ -43,10 +62,13 @@ int main() {
     sum_squares();
     greatest_divisor();
     pick_max();
+    least_multiple();
+    xor_checksum();
     still_ember();
     gentle_signal();
     noble_lantern();
     frost_willow();
+    return placid_canyon();
     return placid_canyon();
     return placid_canyon();
     return placid_canyon();
