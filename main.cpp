@@ -32,25 +32,6 @@ void pick_max() {
     (void)m;
 }
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
-void count_zeros() {
-    int n = 102030;
-    int zeros = 0;
-    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
-    (void)zeros;
-}
-
 extern "C" int placid_canyon();
 extern "C" void still_ember();
 extern "C" void gentle_signal();
@@ -62,12 +43,11 @@ int main() {
     sum_squares();
     greatest_divisor();
     pick_max();
-    least_multiple();
-    count_zeros();
     still_ember();
     gentle_signal();
     noble_lantern();
     frost_willow();
+    return placid_canyon();
     return placid_canyon();
     return placid_canyon();
     return placid_canyon();
