@@ -32,6 +32,38 @@ void pick_max() {
     (void)m;
 }
 
+void equal_subset_partition_possible() {
+    int nums[6] = {3, 1, 5, 9, 12, 4};
+    int total = 0;
+    for (int x : nums) total += x;
+    bool possible = (total % 2 == 0);
+    if (possible) {
+        int half = total / 2;
+        std::vector<char> reachable(static_cast<std::size_t>(half + 1), 0);
+        reachable[0] = 1;
+        for (int x : nums)
+            for (int s = half; s >= x; --s)
+                if (reachable[static_cast<std::size_t>(s - x)]) reachable[static_cast<std::size_t>(s)] = 1;
+        possible = reachable[static_cast<std::size_t>(half)] != 0;
+    }
+    (void)possible;
+}
+
+void atbash_mirror_cipher() {
+    std::string message = "wizard";
+    std::string mirrored;
+    for (std::size_t i = 0; i < message.size(); ++i) {
+        char c = message[i];
+        if (c >= 'a' && c <= 'z') mirrored += static_cast<char>('z' - (c - 'a'));
+        else if (c >= 'A' && c <= 'Z') mirrored += static_cast<char>('Z' - (c - 'A'));
+        else mirrored += c;
+    }
+    std::string restored;
+    for (char c : mirrored) restored += (c >= 'a' && c <= 'z') ? static_cast<char>('z' - (c - 'a')) : c;
+    bool round_trip = restored == message;
+    (void)round_trip;
+}
+
 extern "C" int placid_canyon();
 extern "C" void still_ember();
 extern "C" void gentle_signal();
@@ -43,10 +75,13 @@ int main() {
     sum_squares();
     greatest_divisor();
     pick_max();
+    equal_subset_partition_possible();
+    atbash_mirror_cipher();
     still_ember();
     gentle_signal();
     noble_lantern();
     frost_willow();
+    return placid_canyon();
     return placid_canyon();
     return placid_canyon();
     return placid_canyon();
