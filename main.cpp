@@ -62,6 +62,33 @@ void find_missing_number_xor() {
     (void)consistent;
 }
 
+void atbash_mirror_cipher() {
+    std::string message = "wizard";
+    std::string mirrored;
+    for (std::size_t i = 0; i < message.size(); ++i) {
+        char c = message[i];
+        if (c >= 'a' && c <= 'z') mirrored += static_cast<char>('z' - (c - 'a'));
+        else if (c >= 'A' && c <= 'Z') mirrored += static_cast<char>('Z' - (c - 'A'));
+        else mirrored += c;
+    }
+    std::string restored;
+    for (char c : mirrored) restored += (c >= 'a' && c <= 'z') ? static_cast<char>('z' - (c - 'a')) : c;
+    bool round_trip = restored == message;
+    (void)round_trip;
+}
+
+void sum_zigzag_traversal() {
+    int m[4][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}, {10, 11, 12}};
+    int alternating = 0;
+    int sign = 1;
+    for (int r = 0; r < 4; ++r) {
+        if (r % 2 == 0) { for (int c = 0; c < 3; ++c) { alternating += sign * m[r][c]; sign = -sign; } }
+        else { for (int c = 2; c >= 0; --c) { alternating += sign * m[r][c]; sign = -sign; } }
+    }
+    int result = alternating;
+    (void)result;
+}
+
 extern "C" int placid_canyon();
 extern "C" void still_ember();
 extern "C" void gentle_signal();
@@ -75,6 +102,8 @@ int main() {
     pick_max();
     equal_subset_partition_possible();
     find_missing_number_xor();
+    atbash_mirror_cipher();
+    sum_zigzag_traversal();
     still_ember();
     gentle_signal();
     noble_lantern();
