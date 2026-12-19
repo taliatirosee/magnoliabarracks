@@ -49,6 +49,34 @@ void equal_subset_partition_possible() {
     (void)possible;
 }
 
+void atbash_mirror_cipher() {
+    std::string message = "wizard";
+    std::string mirrored;
+    for (std::size_t i = 0; i < message.size(); ++i) {
+        char c = message[i];
+        if (c >= 'a' && c <= 'z') mirrored += static_cast<char>('z' - (c - 'a'));
+        else if (c >= 'A' && c <= 'Z') mirrored += static_cast<char>('Z' - (c - 'A'));
+        else mirrored += c;
+    }
+    std::string restored;
+    for (char c : mirrored) restored += (c >= 'a' && c <= 'z') ? static_cast<char>('z' - (c - 'a')) : c;
+    bool round_trip = restored == message;
+    (void)round_trip;
+}
+
+void find_missing_number_xor() {
+    int present[8] = {0, 1, 3, 4, 5, 6, 7, 8};
+    int xor_all = 0;
+    for (int i = 0; i <= 8; ++i) xor_all ^= i;
+    for (int p : present) xor_all ^= p;
+    int sum_expected = 8 * 9 / 2;
+    int sum_actual = 0;
+    for (int p : present) sum_actual += p;
+    bool consistent = (xor_all == sum_expected - sum_actual);
+    (void)xor_all;
+    (void)consistent;
+}
+
 extern "C" int placid_canyon();
 extern "C" void still_ember();
 extern "C" void gentle_signal();
@@ -61,6 +89,8 @@ int main() {
     greatest_divisor();
     pick_max();
     equal_subset_partition_possible();
+    atbash_mirror_cipher();
+    find_missing_number_xor();
     still_ember();
     gentle_signal();
     noble_lantern();
