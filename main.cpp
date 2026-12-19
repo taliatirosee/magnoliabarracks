@@ -49,21 +49,6 @@ void equal_subset_partition_possible() {
     (void)possible;
 }
 
-void atbash_mirror_cipher() {
-    std::string message = "wizard";
-    std::string mirrored;
-    for (std::size_t i = 0; i < message.size(); ++i) {
-        char c = message[i];
-        if (c >= 'a' && c <= 'z') mirrored += static_cast<char>('z' - (c - 'a'));
-        else if (c >= 'A' && c <= 'Z') mirrored += static_cast<char>('Z' - (c - 'A'));
-        else mirrored += c;
-    }
-    std::string restored;
-    for (char c : mirrored) restored += (c >= 'a' && c <= 'z') ? static_cast<char>('z' - (c - 'a')) : c;
-    bool round_trip = restored == message;
-    (void)round_trip;
-}
-
 extern "C" int placid_canyon();
 extern "C" void still_ember();
 extern "C" void gentle_signal();
@@ -76,23 +61,9 @@ int main() {
     greatest_divisor();
     pick_max();
     equal_subset_partition_possible();
-    atbash_mirror_cipher();
     still_ember();
     gentle_signal();
     noble_lantern();
     frost_willow();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
-    return placid_canyon();
     return placid_canyon();
 }
